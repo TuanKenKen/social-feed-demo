@@ -1,0 +1,9 @@
+services:
+  pg:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: socialfeed
+    ports:
+      - "5432:5432"
